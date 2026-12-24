@@ -1,0 +1,6 @@
+{
+  "name": "ASCII Love Studio",
+  "description": "Animated ASCII portrait and code art gift generator with multilingual love streams, interactive canvas effects, and client-side PNG, GIF, video, and text exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
